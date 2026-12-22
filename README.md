@@ -1,86 +1,96 @@
 
+<!-- 
+  SMRUTHI'S GITHUB PROFILE
+  Theme: F.R.I.E.N.D.S. x Central Perk
+-->
+
 <div align="center">
 
-<!-- THE FRIENDS INTRO -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B3FA0,50:9B59B6,100:E5A04B&height=200&section=header&text=The%20One%20Where%20Smruthi%20Codes&fontSize=34&fontColor=ffffff&fontAlignY=40&desc=AI%2FML%20%7C%20Full-Stack%20Engineer&descAlignY=62&descSize=19" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38243F,50:754C70,100:E6B94A&height=220&section=header&text=Smruthi%20Sundar&fontSize=48&fontColor=FFF4E6&fontAlignY=38&desc=The%20One%20Where%20I%20Build%20Cool%20Things&descAlignY=58&descSize=17" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&pause=1200&color=B08AD9&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+corner+of+GitHub!;Could+I+BE+any+more+excited+about+AI%3F;Building+cool+things%2C+one+commit+at+a+time;Pivot!+Pivot!+Pivot!+%F0%9F%98%84" />
+  <h3>☕ Welcome to my little corner of GitHub!</h3>
 
-<br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=21&duration=3000&pause=1000&color=E6B94A&center=true&vCenter=true&width=650&lines=MS+Computer+Science+%40+UNC+Charlotte;AI%2FML+%26+Full-Stack+Developer;Building+things+that+make+life+easier;Could+I+BE+any+more+excited+about+tech%3F" />
 
-<a href="https://github.com/ssunda24-droid">
-<img src="https://img.shields.io/badge/GitHub-My_Profile-6B3FA0?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/smruthi-s-67970526a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+  <br/>
 
-<a href="mailto:sundarsmruthi@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_Hello-E5A04B?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <img src="https://img.shields.io/badge/☕_Current_Status-Building_something_cool-754C70?style=for-the-badge" />
+
+  <br/><br/>
+
+  <a href="https://www.linkedin.com/in/smruthi-s-67970526a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-754C70?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:sundarsmruthi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-E6B94A?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/ssunda24-droid">
+    <img src="https://img.shields.io/badge/GitHub-Follow-38243F?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
 </div>
 
 ---
 
 <div align="center">
 
-# ☕ Welcome to Central Perk!
-
-### The One Where You Get to Know Me
+## 🟣 The One With My Story
 
 </div>
 
-Hey! I'm **Smruthi Sundar** 👋
+Hey! I'm **Smruthi**, a Computer Science graduate student at **UNC Charlotte** and a software engineer who enjoys building things at the intersection of AI and full-stack development.
 
-I'm a Software Engineer pursuing my **Master's in Computer Science at the University of North Carolina at Charlotte**.
+Previously, I worked as a Software Engineer at **Comcast**, building enterprise web applications with React and TypeScript.
 
-Just like the six friends, I believe great things happen when different ideas come together. Mine happen to involve code, AI, and a lot of curiosity!
+Currently, I'm exploring LLM applications, RAG systems, AI-powered developer tools, and scalable backend systems.
 
-- 🤖 Exploring Generative AI, LLMs, RAG, and AI Agents.
-- 💻 Building full-stack applications and intelligent systems.
-- 🧠 Experimenting with Machine Learning.
-- ⚙️ Turning ideas into useful software products.
-- ☕ Fueled by curiosity and occasional coffee breaks!
-
-**My motto:** Could I BE any more excited about building something new?
+A little bit of curiosity, a lot of coffee, and a constant desire to learn something new. ☕
 
 ---
 
 <div align="center">
 
-# 🟣 The One With My Tech Stack
+## 🛋️ The One With My Tech Stack
 
-*The tools that make the magic happen!*
+*Pivot! Pivot! Pivot! Between technologies.*
 
 </div>
 
-### 💻 Programming Languages
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp&theme=dark" />
+### 💻 Languages
 
-### 🎨 Frontend Development
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,html,css" />
 
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" />
+### 🎨 Frontend
 
-### ⚙️ Backend & Cloud
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" />
 
-<img src="https://skillicons.dev/icons?i=fastapi,firebase&theme=dark" />
+### ⚙️ Backend & Databases
 
-### 🤖 AI / Machine Learning
+<img src="https://skillicons.dev/icons?i=fastapi,firebase,nodejs,postgres,mongodb" />
 
-**RAG · LLMs · FAISS · Groq · POML · FastEmbed · Pinecone · Streamlit**
+### 🤖 AI / ML & GenAI
 
-### 🧪 Testing & Developer Tools
+<img src="https://img.shields.io/badge/RAG-38243F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FAISS-754C70?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Groq-E6B94A?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/Pinecone-38243F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-754C70?style=for-the-badge&logo=streamlit&logoColor=white"/>
 
-**Jest · React Testing Library · Git · GitHub · CI/CD · Gradio · Render**
+### 🛠️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
+
+</div>
 
 ---
 
 <div align="center">
 
-# 🛋️ The One With My Projects
+## ☕ The One With My Projects
 
-*Welcome to my version of Central Perk — where ideas turn into applications!*
+*Could these projects BE any cooler?*
 
 </div>
 
@@ -88,46 +98,63 @@ Just like the six friends, I believe great things happen when different ideas co
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 The One With JobFit RAG
+<h3>🤖 The One With JobFit RAG</h3>
 
-An AI-powered application that helps connect resumes with job descriptions using Retrieval-Augmented Generation.
+An AI-powered resume and job description matching system using retrieval-augmented generation.
 
-**Tech:** Python · RAG · FAISS · Groq · LLMs
+- POML-based workflows
+- FAISS vector search
+- Groq LLM integration
+- Resume and job description analysis
 
-<a href="https://github.com/ssunda24-droid/jobfit-rag">☕ Grab a coffee and explore →</a>
+<a href="https://github.com/ssunda24-droid/jobfit-rag">
+  <img src="https://img.shields.io/badge/View_Project-754C70?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📚 The One With NotebookLM Clone
+<h3>📚 The One With NotebookLM Clone</h3>
 
-An AI-powered document research assistant that allows users to interact with their documents through conversational AI.
+An AI-powered application for interacting with uploaded documents and retrieving relevant information.
 
-**Tech:** Python · RAG · Embeddings · Vector Search
+- Gradio interface
+- FastEmbed
+- Pinecone vector database
+- Render deployment
 
-<a href="https://github.com/ssunda24-droid/notebooklm-clone">📖 Explore the project →</a>
+<a href="https://github.com/ssunda24-droid/notebooklm-clone">
+  <img src="https://img.shields.io/badge/View_Project-754C70?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 The One With Machine Learning
+<h3>🧠 The One With RepoMind</h3>
 
-A cardiovascular disease prediction project using feature selection techniques.
+A developer-focused project exploring AI-assisted understanding of code repositories.
 
-**Tech:** Python · Relief · Lasso · Streamlit
+- AI-powered developer workflows
+- Repository exploration
+- Intelligent code assistance
+
+<a href="https://github.com/ssunda24-droid/RepoMind">
+  <img src="https://img.shields.io/badge/View_Project-754C70?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 💻 The One With RepoMind
+<h3>❤️ The One With Heart Health Prediction</h3>
 
-Exploring AI-powered codebase understanding and developer productivity.
+A machine learning project predicting cardiovascular disease risk.
 
-**Focus:** AI · Developer Tools · Code Intelligence
-
-<a href="https://github.com/ssunda24-droid/RepoMind">🔍 Explore the project →</a>
+- Feature selection using Relief and Lasso
+- Machine learning classification
+- Streamlit application
 
 </td>
 </tr>
@@ -137,31 +164,15 @@ Exploring AI-powered codebase understanding and developer productivity.
 
 <div align="center">
 
-# 📺 The One Where I Keep Learning
+## 📊 The One Where I Keep Coding
 
-*Every episode brings something new!*
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ssunda24-droid&show_icons=true&theme=dracula&hide_border=true&title_color=E6B94A&icon_color=E6B94A&text_color=F5EBDD&bg_color=38243F" />
 
-</div>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssunda24-droid&layout=compact&theme=dracula&hide_border=true&title_color=E6B94A&text_color=F5EBDD&bg_color=38243F" />
 
-- 🚀 Building end-to-end AI-powered applications.
-- 🧩 Exploring RAG architectures and intelligent agents.
-- 💻 Improving full-stack and backend engineering skills.
-- 🧠 Learning more about machine learning and scalable systems.
-- ✨ Turning side-project ideas into real products.
+<br/>
 
----
-
-<div align="center">
-
-# 📊 The One With My GitHub Stats
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ssunda24-droid&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssunda24-droid&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ssunda24-droid&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=ssunda24-droid&theme=dracula&hide_border=true&background=38243F&ring=E6B94A&fire=E6B94A&currStreakLabel=E6B94A" />
 
 </div>
 
@@ -169,14 +180,34 @@ Exploring AI-powered codebase understanding and developer productivity.
 
 <div align="center">
 
-# 💜 I'll Be There For You!
+## 🎬 The One With My Current Obsessions
 
-Whether it's discussing AI, collaborating on projects, or talking about the next big idea, I'm always happy to connect!
+☕ Coffee and debugging
 
-**Could I BE any more grateful that you visited my profile?**
+🤖 Building practical AI applications
 
-☕ Thanks for stopping by!
+🧩 Solving problems with data structures and algorithms
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E5A04B,50:9B59B6,100:6B3FA0&height=120&section=footer" width="100%" />
+🚀 Exploring backend engineering and scalable systems
+
+📖 Learning something new every day
+
+</div>
+
+---
+
+<div align="center">
+
+## 💛 I'll Be There For You!
+
+*Thanks for stopping by my GitHub!*
+
+If you like what I'm building, feel free to explore my repositories, connect with me, or collaborate on something exciting.
+
+**Could I BE any more grateful for your visit?** 😄
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E6B94A,50:754C70,100:38243F&height=120&section=footer" width="100%"/>
 
 </div>
