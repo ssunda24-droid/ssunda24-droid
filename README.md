@@ -37,25 +37,29 @@ With professional experience building enterprise web applications, I'm passionat
 
 ---
 
+
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
+<img src="https://skillicons.dev/icons?i=python,js,ts,cpp&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java&theme=dark" />
+### 🎨 Frontend Development
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" />
 
-### Frontend Development
+### ⚙️ Backend & Cloud
+<img src="https://skillicons.dev/icons?i=fastapi,firebase&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" />
+### 🤖 AI / Machine Learning
 
-### Backend & Databases
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mongodb,firebase&theme=dark" />
+**RAG · LLMs · FAISS · Groq · POML · FastEmbed · Pinecone · Streamlit**
 
-### AI / ML & Tools
+### 🧪 Testing & Developer Tools
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,docker,git,github,vscode&theme=dark" />
+**Jest · React Testing Library · Git · GitHub · CI/CD · Gradio · Render**
 
 </div>
 
