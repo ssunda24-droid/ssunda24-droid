@@ -88,60 +88,138 @@
 
 ## 🛠️ The One With My Projects
 
-### 1. JobFit RAG — AI-Powered Resume Analyzer
+<div align="center">
+  <i>Six friends, countless ideas, and a few projects brewing at Central Perk ☕</i>
+</div>
 
-An AI-powered application that analyzes resumes against job descriptions using Retrieval-Augmented Generation.
+<br/>
 
-- Built a POML-based workflow for job description and resume analysis.
-- Integrated FAISS for vector similarity search.
-- Used Groq LLMs for AI-powered analysis and insights.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Tech:** Python · RAG · FAISS · Groq · POML
+<h3 align="center">☕ The One With JobFit RAG</h3>
 
-[View Repository](https://github.com/ssunda24-droid/jobfit-rag)
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Resume%20Analyzer-8B5A8E?style=for-the-badge"/>
+</p>
 
----
+An AI-powered resume analyzer that compares resumes with job descriptions using Retrieval-Augmented Generation.
 
-### 2. DevMind — AI-Powered Developer Assistant
+- POML-based workflows for resume and JD analysis.
+- FAISS for vector similarity search.
+- Groq LLM integration for intelligent insights.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FAISS-Vector%20Search-00599C?style=flat"/>
+  <img src="https://img.shields.io/badge/Groq-LLM-F55036?style=flat"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ssunda24-droid/jobfit-rag">
+    <img src="https://img.shields.io/badge/View%20Project-E6B94A?style=for-the-badge&logo=github&logoColor=38243F"/>
+  </a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🤖 The One With DevMind</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Full--Stack%20Developer%20Assistant-8B5A8E?style=for-the-badge"/>
+</p>
 
 Building a full-stack AI application designed to support developers with intelligent assistance and developer-focused workflows.
 
-- Developing a Python backend using FastAPI.
-- Exploring AI integration and application architecture.
-- Building with a focus on testing, maintainability, and deployment.
+- Developing a Python backend with FastAPI.
+- Integrating AI capabilities into developer workflows.
+- Focusing on testing, maintainability, and deployment.
 
-**Tech:** Python · FastAPI · React/Next.js · AI · REST APIs
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI-LLM%20Integration-8B5A8E?style=flat"/>
+</p>
 
-[View Repository](YOUR_DEVMIND_REPOSITORY_URL)
+<p align="center">
+  <a href="https://github.com/ssunda24-droid/DevMind">
+    <img src="https://img.shields.io/badge/View%20Project-E6B94A?style=for-the-badge&logo=github&logoColor=38243F"/>
+  </a>
+</p>
 
----
+</td>
+</tr>
 
-### 3. NotebookLM Clone — AI-Powered Research Assistant
+<tr>
+<td width="50%" valign="top">
 
-A document-based AI assistant inspired by NotebookLM that helps users interact with their uploaded content.
+<h3 align="center">📚 The One With NotebookLM Clone</h3>
 
-- Built an interactive application using Gradio.
-- Used FastEmbed for embedding generation.
-- Integrated Pinecone for vector storage and retrieval.
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Research%20Assistant-8B5A8E?style=for-the-badge"/>
+</p>
+
+A document-based AI assistant inspired by NotebookLM that lets users interact with their uploaded content.
+
+- Built an interactive interface using Gradio.
+- FastEmbed for embedding generation.
+- Pinecone for vector storage and retrieval.
 - Deployed using Render.
 
-**Tech:** Python · Gradio · FastEmbed · Pinecone · Render
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat&logo=gradio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pinecone-008F83?style=flat"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black"/>
+</p>
 
-[View Repository](https://github.com/ssunda24-droid/notebooklm-clone)
+<p align="center">
+  <a href="https://github.com/ssunda24-droid/notebooklm-clone">
+    <img src="https://img.shields.io/badge/View%20Project-E6B94A?style=for-the-badge&logo=github&logoColor=38243F"/>
+  </a>
+</p>
 
----
+</td>
 
-### 4. Edric-CLI — AI Coding Assistant
+<td width="50%" valign="top">
 
-A collaborative AI coding assistant project designed to bring LLM-powered coding capabilities into a command-line workflow.
+<h3 align="center">💻 The One With Edric-CLI</h3>
 
-- Integrated Groq and Ollama for LLM-powered assistance.
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Coding%20Assistant-8B5A8E?style=for-the-badge"/>
+</p>
+
+A collaborative AI coding assistant designed to bring LLM-powered capabilities into a command-line workflow.
+
+- Integrated Groq and Ollama.
 - Experimented with Qwen 2.5 Coder.
-- Collaborated with a team of developers to build the application.
+- Collaborated with a team of four developers.
 
-**Tech:** Python · Groq · Ollama · Qwen 2.5 Coder
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat"/>
+  <img src="https://img.shields.io/badge/Qwen-2.5%20Coder-8B5A8E?style=flat"/>
+</p>
 
-[View Repository](YOUR_EDRIC_CLI_REPOSITORY_URL)
+<p align="center">
+  <a href="https://github.com/ssunda24-droid/CodingAssistant">
+    <img src="https://img.shields.io/badge/View%20Project-E6B94A?style=for-the-badge&logo=github&logoColor=38243F"/>
+  </a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <i>Could these projects BE any cooler? 💜</i>
+</div>
+
+
 
 ---
 
