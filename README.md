@@ -4,7 +4,10 @@
 <!-- ====================================================== -->
 
 <div align="center">
-
+  <img src="./assets/friends-github-header.gif"
+       width="100%"
+       alt="Friends animated GitHub header"/>
+</div>
 
 
   <!-- ANIMATED INTRO -->
