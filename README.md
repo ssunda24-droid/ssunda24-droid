@@ -136,7 +136,7 @@ An AI-powered developer-focused application I'm building from scratch.
 
 **Status:** In development 🚧
 
-<a href="YOUR_DEVMIND_REPOSITORY_URL">
+<a href="https://github.com/ssunda24-droid/DevMind">
   <img src="https://img.shields.io/badge/View_Project-754C70?style=for-the-badge&logo=github"/>
 </a>
 
@@ -174,7 +174,7 @@ An AI-powered coding assistant designed to support developer workflows through L
 - AI-assisted coding workflows
 - Collaborative development
 
-<a href="YOUR_EDRIC_CLI_REPOSITORY_URL">
+<a href="https://github.com/ssunda24-droid/CodingAssistant">
   <img src="https://img.shields.io/badge/View_Project-754C70?style=for-the-badge&logo=github"/>
 </a>
 
@@ -207,19 +207,6 @@ alt="GitHub contribution streak"/>
 
 ---
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
-
-<div align="center">
-
-## 🟡 The One With My Contributions
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ssunda24-droid&bg_color=38243f&color=f5ebdd&line=e6b94a&point=ffffff&area=true&hide_border=true"
-width="100%"
-alt="GitHub contribution activity graph"/>
-
-</div>
-
----
 
 <!-- ================= CURRENT INTERESTS ================= -->
 
