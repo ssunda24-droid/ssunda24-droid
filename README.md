@@ -5,12 +5,7 @@
 
 <div align="center">
 
-  <!-- CUSTOM CENTRAL PERK BANNER -->
-  <img src="./assets/friends-banner.png"
-       width="100%"
-       alt="Smruthi's Central Perk inspired banner"/>
 
-  <br/>
 
   <!-- ANIMATED INTRO -->
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=23&duration=2800&pause=900&color=E6B94A&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Smruthi+Sundar!+%F0%9F%91%8B;MS+Computer+Science+%40+UNC+Charlotte;AI%2FML+%26+Full-Stack+Developer;Building+AI-powered+applications;Could+I+BE+any+more+excited+about+tech%3F" />
