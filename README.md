@@ -89,7 +89,6 @@
 ## 🛠️ The One With My Projects
 
 <div align="center">
-  <i>Six friends, countless ideas, and a few projects brewing at Central Perk ☕</i>
 </div>
 
 <br/>
