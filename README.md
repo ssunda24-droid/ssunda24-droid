@@ -2,9 +2,11 @@
 <!-- ===================== FRIENDS HEADER ===================== -->
 
 <div align="center">
-  <img src="./assets/friends-github-header.gif"
-       width="100%"
-       alt="Friends themed animated GitHub header"/>
+  <img
+    src="./assets/giphy-2.gif"
+    width="500"
+    alt="Friends waving through the apartment window"
+  />
 </div>
 
 <h1 align="center">Hey there! I'm Smruthi 👋</h1>
@@ -15,13 +17,7 @@
 
 <div align="center">
 
- <div align="center">
-  <img
-    src="./assets/giphy-2.gif"
-    width="500"
-    alt="Friends waving through the apartment window"
-  />
-</div>
+ 
   <br/>
 <!-- CENTRAL-PERK-START -->
 ## ☕ A Day at Central Perk
