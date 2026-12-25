@@ -23,9 +23,11 @@
 
 **Today's Central Perk Vibe**
 
-A fresh cup, a new idea, and another day of building something awesome.
+Take a coffee break, think differently, and build something meaningful.
 
-✨ Developer mood: Building AI magic!
+✨ Developer mood: Full-stack mode activated ⚡
+
+<sub>Last brewed: December 25, 2026</sub>
 <!-- CENTRAL-PERK-END -->
 
   <a href="https://linkedin.com/in/smruthi-s-67970526a/">
