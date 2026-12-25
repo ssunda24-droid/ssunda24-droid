@@ -47,15 +47,19 @@ today = datetime.now(timezone.utc).date()
 message, mood = MESSAGES[today.toordinal() % len(MESSAGES)]
 
 updated_section = f"""<!-- CENTRAL-PERK-START -->
-## ☕ A Day at Central Perk
+<h2 align="center">☕ A Day at Central Perk</h2>
 
-**Today's Central Perk Vibe**
+<p align="center">
+  <b>Today's Central Perk Vibe</b>
+</p>
 
-{message}
+<p align="center">{message}</p>
 
-✨ Developer mood: {mood}
+<p align="center">✨ Developer mood: {mood}</p>
 
-<sub>Last brewed: {today.strftime("%B %d, %Y")}</sub>
+<p align="center">
+  <sub>Last brewed: {today.strftime("%B %d, %Y")}</sub>
+</p>
 <!-- CENTRAL-PERK-END -->"""
 
 before, remainder = content.split(start_marker, 1)
