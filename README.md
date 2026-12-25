@@ -15,8 +15,13 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=E6B94A&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications+%F0%9F%A4%96;Turning+ideas+into+working+products+%F0%9F%92%BB;Exploring+LLMs%2C+RAG+%26+Full-Stack+AI+%E2%9C%A8;Could+I+BE+any+more+excited+to+code%3F" alt="Typing SVG" />
-
+ <div align="center">
+  <img
+    src="./assets/giphy-2.gif"
+    width="500"
+    alt="Friends waving through the apartment window"
+  />
+</div>
   <br/>
 <!-- CENTRAL-PERK-START -->
 ## ☕ A Day at Central Perk
