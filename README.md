@@ -20,15 +20,19 @@
  
   <br/>
 <!-- CENTRAL-PERK-START -->
-## ☕ A Day at Central Perk
+<h2 align="center">☕ A Day at Central Perk</h2>
 
-**Today's Central Perk Vibe**
+<p align="center">
+  <b>Today's Central Perk Vibe</b>
+</p>
 
-Take a coffee break, think differently, and build something meaningful.
+<p align="center">Take a coffee break, think differently, and build something meaningful.</p>
 
-✨ Developer mood: Full-stack mode activated ⚡
+<p align="center">✨ Developer mood: Full-stack mode activated ⚡</p>
 
-<sub>Last brewed: December 25, 2026</sub>
+<p align="center">
+  <sub>Last brewed: December 25, 2026</sub>
+</p>
 <!-- CENTRAL-PERK-END -->
 
   <a href="https://linkedin.com/in/smruthi-s-67970526a/">
