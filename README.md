@@ -18,6 +18,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=E6B94A&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications+%F0%9F%A4%96;Turning+ideas+into+working+products+%F0%9F%92%BB;Exploring+LLMs%2C+RAG+%26+Full-Stack+AI+%E2%9C%A8;Could+I+BE+any+more+excited+to+code%3F" alt="Typing SVG" />
 
   <br/>
+<!-- CENTRAL-PERK-START -->
+## ☕ A Day at Central Perk
+
+**Today's Central Perk Vibe**
+
+A fresh cup, a new idea, and another day of building something awesome.
+
+✨ Developer mood: Building AI magic!
+<!-- CENTRAL-PERK-END -->
 
   <a href="https://linkedin.com/in/smruthi-s-67970526a/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-E6B94A?style=for-the-badge&logo=linkedin&logoColor=white" />
