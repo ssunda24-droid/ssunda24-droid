@@ -26,12 +26,12 @@
   <b>Today's Central Perk Vibe</b>
 </p>
 
-<p align="center">A fresh cup, a new idea, and another day of building something awesome.</p>
+<p align="center">Central Perk is open! Time to turn curiosity into code.</p>
 
-<p align="center">✨ Developer mood: Building AI magic ✨</p>
+<p align="center">✨ Developer mood: Debugging with coffee ☕</p>
 
 <p align="center">
-  <sub>Last brewed: December 27, 2026</sub>
+  <sub>Last brewed: December 28, 2026</sub>
 </p>
 <!-- CENTRAL-PERK-END -->
 
