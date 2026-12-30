@@ -26,12 +26,12 @@
   <b>Today's Central Perk Vibe</b>
 </p>
 
-<p align="center">Six friends, endless conversations, and one developer chasing big ideas.</p>
+<p align="center">Today's plan: coffee, creativity, and a little bit of AI.</p>
 
-<p align="center">✨ Developer mood: Learning something new 🚀</p>
+<p align="center">✨ Developer mood: Experimenting with LLMs 🤖</p>
 
 <p align="center">
-  <sub>Last brewed: December 29, 2026</sub>
+  <sub>Last brewed: December 30, 2026</sub>
 </p>
 <!-- CENTRAL-PERK-END -->
 
